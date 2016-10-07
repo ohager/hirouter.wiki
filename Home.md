@@ -1,1 +1,1 @@
-Welcome to the hirouter wiki!
+Soon, more details here, Dude!
